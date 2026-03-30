@@ -1,4 +1,4 @@
-# Investment Analytics Platform
+# Multi-Asset Investment Data & Portfolio Analytics Platform
 
 A Python-based investment analytics platform that automates market data ingestion,
 portfolio risk monitoring, systematic strategy research, and stakeholder reporting.
